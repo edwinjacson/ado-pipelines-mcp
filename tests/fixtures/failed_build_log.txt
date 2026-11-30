@@ -1,0 +1,14 @@
+2026-11-20T10:01:02.1234567Z ##[section]Starting: Maven build
+2026-11-20T10:01:03.0000000Z [INFO] Scanning for projects...
+2026-11-20T10:01:40.0000000Z [INFO] Building site-core 1.4.0-SNAPSHOT
+2026-11-20T10:03:10.0000000Z [INFO] Running com.example.core.models.HeroModelTest
+2026-11-20T10:03:11.0000000Z [ERROR] Tests run: 12, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.84 s <<< FAILURE!
+2026-11-20T10:03:11.0000000Z [ERROR] shouldRenderCtaLink  Time elapsed: 0.02 s  <<< FAILURE!
+2026-11-20T10:03:11.0000000Z org.opentest4j.AssertionFailedError: expected: </content/site/en/quote> but was: <null>
+2026-11-20T10:03:12.0000000Z [INFO] Results:
+2026-11-20T10:03:12.0000000Z [ERROR] Failures:
+2026-11-20T10:03:12.0000000Z [ERROR]   HeroModelTest.shouldRenderCtaLink:48 expected: </content/site/en/quote> but was: <null>
+2026-11-20T10:03:12.0000000Z [INFO] BUILD FAILURE
+2026-11-20T10:03:12.0000000Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project site-core: There are test failures.
+2026-11-20T10:03:13.0000000Z ##[error]Process completed with exit code 1.
+2026-11-20T10:03:13.0000000Z ##[section]Finishing: Maven build
